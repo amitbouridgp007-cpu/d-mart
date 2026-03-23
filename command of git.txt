@@ -1,0 +1,13 @@
+for first time need to configure github in our system 
+All this command need to run in cmd 
+
+git config --global user.name"amitbouridgp007-cpu"
+
+git config --global user.email "amitbouridgp007@gmail.com"
+
+mandatory command 
+ https://github.com/amitbouridgp007-cpu/project.git
+
+git pull origin (branch name )- man
+
+
